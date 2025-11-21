@@ -1,0 +1,6 @@
+@gtfMockServer_HostAddress = http://localhost:5232
+
+GET {{gtfMockServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
